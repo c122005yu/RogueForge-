@@ -1,0 +1,7 @@
+.venv/            # 虚拟环境，几百 MB，绝不上传
+__pycache__/      # Python 缓存，自动生成
+*.pyc             # 编译缓存
+.pytest_cache/    # pytest 缓存
+*.json            # 忽略所有 json（存档、临时数据）
+!content/*.json   # 但 content/ 下的 json 要保留（后面内容包用）
+saves/            # 存档目录
